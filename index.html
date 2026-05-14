@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis - Asistent SŠ Otevřeno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chatbot-wrapper">
+            <!-- Header -->
+            <div class="chat-header">
+                <div class="header-content">
+                    <div class="bot-info">
+                        <h1>Jarvis</h1>
+                        <p class="subtitle">Inteligentní asistent SŠ Otevřeno</p>
+                    </div>
+                    <div class="status-indicator">
+                        <span class="online-dot"></span>
+                        <span class="status-text">Online</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Messages Container -->
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">J</div>
+                    <div class="message-content">
+                        <p>Ahoj! Jsem Jarvis, tvůj osobní průvodce v systému SŠ Otevřeno. Jak ti dnes mohu pomoci? Zeptej se mě na cokoli týkajícího se studia, kreditů, výzev nebo libovolného dalšího aspektu naší školy!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="chat-input-area">
+                <form id="chatForm" class="chat-form">
+                    <input 
+                        type="text" 
+                        id="messageInput" 
+                        placeholder="Napiš svou otázku..." 
+                        class="chat-input"
+                        autocomplete="off"
+                    >
+                    <button type="submit" class="send-button">
+                        <span class="send-icon">➤</span>
+                    </button>
+                </form>
+                <p class="disclaimer">Pokud něco nevím, odkaž na <a href="mailto:info@skola-otevreno.cz">info@skola-otevreno.cz</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
